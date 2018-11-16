@@ -71,32 +71,22 @@ You can also GET products by slug or tags by sending a GET request to the follow
 
 To create an order you should send a POST request to `/orders/` WITH the token in the header of the request. Here's a sample of what you should send:
 `{
-"customer":"5be894d5baa6571798657b5e",
+"customer":"idOfTheCustomer",
 "items": [{
         "quantity":2 ,
         "price":19.90,
-        "product": "5be748ee5bd4e431f8f52e1b"
+        "product": "idOfTheProduct"
     },
     {
         "quantity":"1" ,
         "price":19.90,
-        "product": "5be74a841c2c8909048ffc65"
+        "product": "idOfTheProduct"
     }
     ]
 }`
 
+You'll receive a message of success or failure.
 
-`{`
-`"customer":"5be894d5baa6571798657b5e",`
-`"items": [{`
-        `"quantity":2 ,`
-        `"price":19.90,`
-        `"product": "5be748ee5bd4e431f8f52e1b"`
-    `},`
-    `{`
-        `"quantity":"1" ,`
-        `"price":19.90,`
-        `"product": "5be74a841c2c8909048ffc65"`
-    `}`
-    `]`
-`}`
+If you want to check every order just send a GET to `/orders/` and do not forget to add the token in the header.
+
+That's all you'll need to get it kicking xD
