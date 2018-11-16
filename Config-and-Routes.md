@@ -2,10 +2,12 @@ Here I will some tips of how this API should work. As well as its routes.
 
 The main route just displays a sample code
 
-```{
+```
+{
   "title": "Node API do Rodrigo",
   "version": "0.0.1"
-}```
+}
+```
 
 I have developed a POST to customers on this path `/customers/` where you can create a new customer by sending a json like this one: 
 
