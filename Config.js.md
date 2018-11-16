@@ -10,7 +10,7 @@ Create a file named config.js inside `/src`. This file must contain to following
 Here's an example of how the config.js file should look like:
 
 -------------------------------------------------------------------------------------------------------------------
-
+```
 global.SALT_KEY = 'place your guid code here';
 global.EMAIL_TMPL = 'create some html to your email here';
 
@@ -18,7 +18,7 @@ module.exports = {
     connectionString: 'place your connectionString from mongoDB here',
     sendgridKey: 'place your sendGridKey here';
 }
-
+```
 -------------------------------------------------------------------------------------------------------------------
 Run `npm install` and then `npm run dev` to get it a development server running
 
